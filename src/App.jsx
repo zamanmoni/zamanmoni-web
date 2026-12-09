@@ -1,9 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import { Sun, Moon, Globe, Play, Sparkles, Smartphone, ShieldCheck, TrendingUp, Video, Code2, ExternalLink, Mail, Send, CheckCircle2, ArrowUpRight, ArrowLeft, Menu, X, Youtube, Instagram, Facebook, Layers, Cpu, UserCheck, Share2 } from 'lucide-react';
 
+const WEB3FORMS_ACCESS_KEY = '18ee8bd0-4637-4da0-a787-d633dd11bdd7';
+
 const ANDROID_REEL = {
   reelUrl: 'https://www.facebook.com/reel/2236799130192404',
-  embedUrl: 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent('https://www.facebook.com/reel/2236799130192404') + '&show_text=false&autoplay=true',
+  embedUrl: 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent('https://www.facebook.com/reel/2236799130192404') + '&show_text=false&autoplay=false',
   youtubeUrl: 'https://www.youtube.com/@moniruzzaman.ru',
   title: {
     en: 'Phone Slow? Speed Up Android in Just 30 Seconds | Android Speed Up Tips Bangla',
@@ -14,11 +16,11 @@ const ANDROID_REEL = {
 const DATA = {
   en: {
     nav: ['About', 'Expertise', 'Content', 'Tools', 'Connect'],
-    badge: 'Digital Creator • Tech & AI Educator • APP Developer',
+    badge: 'Digital Creator • Tech & AI Educator • App Developer',
     greeting: "Hi, I'm",
     name: 'Moniruzzaman Moni',
     tagline: 'Educating Through Tech & AI, and Crafting Useful Mobile & Web Apps.',
-    desc: 'Helping thousands navigate smartphone optimization, emerging AI workflows, social media growth, and everyday digital productivity with practical content.',
+    desc: 'Helping thousands navigate smartphone optimization, emerging AI workflows, social media growth, and privacy-first mobile & web apps.',
     cta1: 'Explore Latest Videos',
     cta2: 'Work With Me',
     stats: [['4+', 'Core Niches'], ['150+', 'Tech & AI Guides'], ['Growing', 'Community Reach']],
@@ -35,8 +37,8 @@ const DATA = {
     nicheTitle: 'What I Create & Share',
     nicheSub: 'Focused on high-value digital education and engaging visual storytelling.',
     niches: [
-      ['ai', 'AI Tools & Future Tech', 'Hands-on reviews of generative AI apps, smart prompts, voice/video AI workflows, and digital safety.', 'AI Workflows'],
       ['tech', 'Tech & Mobile Mastery', 'Deep-dive Android & iOS settings, battery & speed optimization, privacy protection, and hidden smartphone features.', 'Tutorials'],
+      ['ai', 'AI Tools & Future Tech', 'Hands-on reviews of generative AI apps, smart prompts, voice/video AI workflows, and digital safety.', 'AI Workflows'],
       ['social', 'Social Media & Creator Growth', 'Actionable strategies for Facebook & YouTube creators—reach optimization and monetization.', 'Creator Economy'],
       ['lifestyle', 'Daily Vlogs & Lifestyle', 'Behind-the-scenes creator life, family moments, travel snippets, and honest reflections from Bangladesh.', 'Vlogs & Stories'],
       ['development', 'Android & Web App Development', 'Building privacy-first Android apps in Kotlin & Jetpack Compose alongside fast, responsive React web applications.', 'App & Web Dev']
@@ -121,7 +123,7 @@ const DATA = {
     conTag: 'COLLABORATIONS & INQUIRIES',
     conTitle: "Let's Create Something Impactful Together",
     conSub: 'Open for brand sponsorships, tech/AI app reviews, digital campaigns, and collaborations.',
-    form: { name: 'Your Name', email: 'Email Address', topic: 'Inquiry Type', topics: ['Brand Sponsorship / Review', 'Content Collaboration', 'Tech / Social Consultation', 'General Message'], msg: 'Message', btn: 'Send Message', sent: 'Message Received!', sentSub: 'Thank you for reaching out. I will get back to you soon.', reset: 'Send Another' },
+    form: { name: 'Your Name', email: 'Email Address', topic: 'Inquiry Type', topics: ['Brand Sponsorship / Review', 'Content Collaboration', 'Tech / Social Consultation', 'General Message'], msg: 'Message', btn: 'Send Message', sending: 'Sending...', sent: 'Message Received!', sentSub: 'Thank you for reaching out. I will get back to you soon.', reset: 'Send Another' },
     rights: '© 2026 Moniruzzaman Moni (zamanmoni.com). All rights reserved.'
   },
   bn: {
@@ -130,7 +132,7 @@ const DATA = {
     greeting: 'স্বাগতম, আমি',
     name: 'মনিরুজ্জামান মনি',
     tagline: 'টেক ও এআই শিক্ষার পাশাপাশি কার্যকর মোবাইল ও ওয়েব অ্যাপ তৈরি।',
-    desc: 'স্মার্টফোন অপ্টিমাইজেশন, আধুনিক AI টুলস, সোশ্যাল মিডিয়া গ্রোথ এবং দৈনন্দিন ডিজিটাল প্রোডাক্টিভিটি নিয়ে সহজ ও কার্যকর টিউটোরিয়াল তৈরি করছি।',
+    desc: 'স্মার্টফোন অপ্টিমাইজেশন, আধুনিক AI টুলস, সোশ্যাল মিডিয়া গ্রোথ এবং প্রাইভেসি-ফার্স্ট মোবাইল ও ওয়েব অ্যাপ নিয়ে সহজ ও কার্যকর কাজ করছি।',
     cta1: 'সাম্প্রতিক ভিডিও দেখুন',
     cta2: 'কোলাবরেশন করুন',
     stats: [['৪+', 'মূল ক্যাটাগরি'], ['১৫০+', 'টেক ও এআই গাইড'], ['বর্ধনশীল', 'কমিউনিটি']],
@@ -233,7 +235,7 @@ const DATA = {
     conTag: 'স্পন্সরশিপ ও যোগাযোগ',
     conTitle: 'একসাথে নতুন কিছু তৈরি করা যাক',
     conSub: 'ব্র্যান্ড স্পন্সরশিপ, টেক বা AI অ্যাপ রিভিউ এবং কোলাবরেশনের জন্য মেসেজ পাঠান।',
-    form: { name: 'আপনার নাম', email: 'ইমেইল অ্যাড্রেস', topic: 'বিষয় নির্বাচন করুন', topics: ['ব্র্যান্ড স্পন্সরশিপ / রিভিউ', 'কন্টেন্ট কোলাবরেশন', 'টেক / সোশ্যাল পরামর্শ', 'সাধারণ বার্তা'], msg: 'আপনার বার্তা', btn: 'বার্তা পাঠান', sent: 'বার্তা পাঠানো হয়েছে!', sentSub: 'যোগাযোগ করার জন্য ধন্যবাদ। শীঘ্রই উত্তর দেব।', reset: 'আরেকটি বার্তা পাঠান' },
+    form: { name: 'আপনার নাম', email: 'ইমেইল অ্যাড্রেস', topic: 'বিষয় নির্বাচন করুন', topics: ['ব্র্যান্ড স্পন্সরশিপ / রিভিউ', 'কন্টেন্ট কোলাবরেশন', 'টেক / সোশ্যাল পরামর্শ', 'সাধারণ বার্তা'], msg: 'আপনার বার্তা', btn: 'বার্তা পাঠান', sending: 'পাঠানো হচ্ছে...', sent: 'বার্তা পাঠানো হয়েছে!', sentSub: 'যোগাযোগ করার জন্য ধন্যবাদ। শীঘ্রই উত্তর দেব।', reset: 'আরেকটি বার্তা পাঠান' },
     rights: '© ২০২৬ মনিরুজ্জামান মনি (zamanmoni.com)। সর্বস্বত্ব সংরক্ষিত।'
   }
 };
@@ -309,6 +311,8 @@ export default function App() {
   const [tab, setTab] = useState('all');
   const [menu, setMenu] = useState(false);
   const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [sendErr, setSendErr] = useState('');
   const [imgErr, setImgErr] = useState(false);
   const [pathname, setPathname] = useState(getPathname);
   const [playingId, setPlayingId] = useState(null);
@@ -326,6 +330,34 @@ export default function App() {
       window.history.pushState({}, '', targetPath);
       setPathname(targetPath);
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
+  const handleContactSubmit = async (e) => {
+    e.preventDefault();
+    setSending(true);
+    setSendErr('');
+
+    const formData = new FormData(e.target);
+    formData.append('access_key', '18ee8bd0-4637-4da0-a787-d633dd11bdd7');
+    formData.append('subject', `New Inquiry from ${formData.get('name')} - zamanmoni.com`);
+
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData
+      });
+      const data = await res.json();
+      if (data.success) {
+        setSent(true);
+        e.target.reset();
+      } else {
+        setSendErr(lang === 'bn' ? 'মেসেজ পাঠানো যায়নি, Access Key যাচাই করে আবার চেষ্টা করুন।' : 'Failed to send message. Please verify your access key and try again.');
+      }
+    } catch {
+      setSendErr(lang === 'bn' ? 'নেটওয়ার্ক সমস্যা! পরে আবার চেষ্টা করুন।' : 'Network error. Please try again.');
+    } finally {
+      setSending(false);
     }
   };
 
@@ -680,19 +712,20 @@ export default function App() {
                 <button onClick={() => setSent(false)} className="px-5 py-2 rounded-xl text-xs font-semibold bg-sky-500 text-white cursor-pointer">{t.form.reset}</button>
               </div>
             ) : (
-              <form onSubmit={(e) => { e.preventDefault(); setSent(true); }} className="space-y-4">
+              <form onSubmit={handleContactSubmit} className="space-y-4">
                 <div className="grid sm:grid-cols-2 gap-4">
-                  <input required placeholder={t.form.name} className={`w-full px-4 py-3 rounded-xl text-sm border outline-none ${dark ? 'bg-slate-950 border-slate-800 text-white' : 'bg-slate-50 border-slate-300'}`} />
-                  <input type="email" required placeholder={t.form.email} className={`w-full px-4 py-3 rounded-xl text-sm border outline-none ${dark ? 'bg-slate-950 border-slate-800 text-white' : 'bg-slate-50 border-slate-300'}`} />
+                  <input name="name" required placeholder={t.form.name} className={`w-full px-4 py-3 rounded-xl text-sm border outline-none ${dark ? 'bg-slate-950 border-slate-800 text-white' : 'bg-slate-50 border-slate-300'}`} />
+                  <input name="email" type="email" required placeholder={t.form.email} className={`w-full px-4 py-3 rounded-xl text-sm border outline-none ${dark ? 'bg-slate-950 border-slate-800 text-white' : 'bg-slate-50 border-slate-300'}`} />
                 </div>
-                <select className={`w-full px-4 py-3 rounded-xl text-sm border outline-none ${dark ? 'bg-slate-950 border-slate-800 text-white' : 'bg-slate-50 border-slate-300'}`}>
-                  {t.form.topics.map((tp, i) => <option key={i}>{tp}</option>)}
+                <select name="topic" className={`w-full px-4 py-3 rounded-xl text-sm border outline-none ${dark ? 'bg-slate-950 border-slate-800 text-white' : 'bg-slate-50 border-slate-300'}`}>
+                  {t.form.topics.map((tp, i) => <option key={i} value={tp}>{tp}</option>)}
                 </select>
-                <textarea rows={4} required placeholder={t.form.msg} className={`w-full px-4 py-3 rounded-xl text-sm border outline-none ${dark ? 'bg-slate-950 border-slate-800 text-white' : 'bg-slate-50 border-slate-300'}`} />
+                <textarea name="message" rows={4} required placeholder={t.form.msg} className={`w-full px-4 py-3 rounded-xl text-sm border outline-none ${dark ? 'bg-slate-950 border-slate-800 text-white' : 'bg-slate-50 border-slate-300'}`} />
+                {sendErr && <p className="text-xs text-rose-500 font-medium">{sendErr}</p>}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
-                  <span className="flex items-center gap-2 text-xs text-slate-400"><Mail className="w-4 h-4 text-sky-500" /> contact@zamanmoni.com</span>
-                  <button type="submit" className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm text-white bg-gradient-to-r from-sky-500 to-blue-600 cursor-pointer">
-                    <Send className="w-4 h-4" /> {t.form.btn}
+                  <a href="mailto:contact@zamanmoni.com" className="flex items-center gap-2 text-xs text-slate-400 hover:text-sky-500"><Mail className="w-4 h-4 text-sky-500" /> contact@zamanmoni.com</a>
+                  <button type="submit" disabled={sending} className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm text-white bg-gradient-to-r from-sky-500 to-blue-600 cursor-pointer disabled:opacity-60">
+                    <Send className="w-4 h-4" /> {sending ? t.form.sending : t.form.btn}
                   </button>
                 </div>
               </form>
