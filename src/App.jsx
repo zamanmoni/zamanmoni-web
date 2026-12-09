@@ -14,10 +14,10 @@ const ANDROID_REEL = {
 const DATA = {
   en: {
     nav: ['About', 'Expertise', 'Content', 'Tools', 'Connect'],
-    badge: 'Digital Creator • Tech & AI Educator',
+    badge: 'Digital Creator • Tech & AI Educator • APP Developer',
     greeting: "Hi, I'm",
     name: 'Moniruzzaman Moni',
-    tagline: 'Simplifying Tech, Mastering AI, and Crafting Authentic Lifestyle Stories.',
+    tagline: 'Educating Through Tech & AI, and Crafting Useful Mobile & Web Apps.',
     desc: 'Helping thousands navigate smartphone optimization, emerging AI workflows, social media growth, and everyday digital productivity with practical content.',
     cta1: 'Explore Latest Videos',
     cta2: 'Work With Me',
@@ -126,10 +126,10 @@ const DATA = {
   },
   bn: {
     nav: ['পরিচিতি', 'বিষয়বস্তু', 'ভিডিও', 'এআই ও টুলস', 'যোগাযোগ'],
-    badge: 'ডিজিটাল ক্রিয়েটর • টেক ও এআই এডুকেটর',
+    badge: 'ডিজিটাল ক্রিয়েটর • টেক ও এআই এডুকেটর • অ্যাপ ডেভেলপার',
     greeting: 'স্বাগতম, আমি',
     name: 'মনিরুজ্জামান মনি',
-    tagline: 'সহজ ভাষায় টেকনোলজি, স্মার্ট এআই ব্যবহার এবং জীবনের গল্প।',
+    tagline: 'টেক ও এআই শিক্ষার পাশাপাশি কার্যকর মোবাইল ও ওয়েব অ্যাপ তৈরি।',
     desc: 'স্মার্টফোন অপ্টিমাইজেশন, আধুনিক AI টুলস, সোশ্যাল মিডিয়া গ্রোথ এবং দৈনন্দিন ডিজিটাল প্রোডাক্টিভিটি নিয়ে সহজ ও কার্যকর টিউটোরিয়াল তৈরি করছি।',
     cta1: 'সাম্প্রতিক ভিডিও দেখুন',
     cta2: 'কোলাবরেশন করুন',
