@@ -35,8 +35,8 @@ const DATA = {
     nicheTitle: 'What I Create & Share',
     nicheSub: 'Focused on high-value digital education and engaging visual storytelling.',
     niches: [
-      ['tech', 'Tech & Mobile Mastery', 'Deep-dive Android & iOS settings, battery & speed optimization, privacy protection, and hidden smartphone features.', 'Tutorials'],
       ['ai', 'AI Tools & Future Tech', 'Hands-on reviews of generative AI apps, smart prompts, voice/video AI workflows, and digital safety.', 'AI Workflows'],
+      ['tech', 'Tech & Mobile Mastery', 'Deep-dive Android & iOS settings, battery & speed optimization, privacy protection, and hidden smartphone features.', 'Tutorials'],
       ['social', 'Social Media & Creator Growth', 'Actionable strategies for Facebook & YouTube creators—reach optimization and monetization.', 'Creator Economy'],
       ['lifestyle', 'Daily Vlogs & Lifestyle', 'Behind-the-scenes creator life, family moments, travel snippets, and honest reflections from Bangladesh.', 'Vlogs & Stories'],
       ['development', 'Android & Web App Development', 'Building privacy-first Android apps in Kotlin & Jetpack Compose alongside fast, responsive React web applications.', 'App & Web Dev']
