@@ -269,7 +269,7 @@ const PRIVACY_POLICIES = {
         title: 'Your choices and contact',
         paragraphs: [
           'You can manage or remove locally stored app data through your device settings. You can also manage advertising and purchase settings through Google Play and your device settings.',
-          'For privacy questions, contact Moniruzzaman Moni at contact@zamanmoni.com or visit zamanmoni.com.'
+          'For privacy questions, contact Moniruzzaman Moni at moniruzzaman.ru@gmail.com or visit zamanmoni.com.'
         ]
       }
     ]
@@ -723,7 +723,7 @@ export default function App() {
                 <textarea name="message" rows={4} required placeholder={t.form.msg} className={`w-full px-4 py-3 rounded-xl text-sm border outline-none ${dark ? 'bg-slate-950 border-slate-800 text-white' : 'bg-slate-50 border-slate-300'}`} />
                 {sendErr && <p className="text-xs text-rose-500 font-medium">{sendErr}</p>}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
-                  <a href="mailto:contact@zamanmoni.com" className="flex items-center gap-2 text-xs text-slate-400 hover:text-sky-500"><Mail className="w-4 h-4 text-sky-500" /> contact@zamanmoni.com</a>
+                  
                   <button type="submit" disabled={sending} className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm text-white bg-gradient-to-r from-sky-500 to-blue-600 cursor-pointer disabled:opacity-60">
                     <Send className="w-4 h-4" /> {sending ? t.form.sending : t.form.btn}
                   </button>
