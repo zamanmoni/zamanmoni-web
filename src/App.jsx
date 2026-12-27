@@ -349,7 +349,7 @@ const PRIVACY_POLICIES = {
           title: 'Your choices and contact',
           paragraphs: [
             'You can remove locally stored app data through your device settings and manage advertising, analytics, and consent choices through available device and app settings.',
-            'This disclosure is consistent with the app’s Google Play Console Data Safety declarations. For privacy questions or requests, contact Md Maniruzzaman through https://zamanmoni.com or monicse84@gmail.com.'
+            'This disclosure is consistent with the app\'s Google Play Console Data Safety declarations. For privacy questions or requests, contact Md Maniruzzaman through https://zamanmoni.com.'
           ],
           links: [
             { label: 'zamanmoni.com', href: 'https://zamanmoni.com' },
@@ -397,7 +397,7 @@ const PRIVACY_POLICIES = {
           title: 'আপনার বিকল্প ও যোগাযোগ',
           paragraphs: [
             'ডিভাইস settings থেকে স্থানীয়ভাবে সংরক্ষিত অ্যাপ ডেটা মুছে দিতে পারেন এবং উপলব্ধ ডিভাইস ও অ্যাপ settings থেকে বিজ্ঞাপন, analytics এবং consent-এর বিকল্প নিয়ন্ত্রণ করতে পারেন।',
-            'এই disclosure অ্যাপের Google Play Console Data Safety declarations-এর সঙ্গে সামঞ্জস্যপূর্ণ। গোপনীয়তা সংক্রান্ত প্রশ্ন বা অনুরোধের জন্য Md Maniruzzaman-এর সঙ্গে https://zamanmoni.com বা monicse84@gmail.com ঠিকানায় যোগাযোগ করুন।'
+            'এই disclosure অ্যাপের Google Play Console Data Safety declarations-এর সঙ্গে সামঞ্জস্যপূর্ণ। গোপনীয়তা সংক্রান্ত প্রশ্ন বা অনুরোধের জন্য https://zamanmoni.com-এর মাধ্যমে Md Maniruzzaman-এর সঙ্গে যোগাযোগ করুন।'
           ],
           links: [
             { label: 'zamanmoni.com', href: 'https://zamanmoni.com' },
