@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Sun, Moon, Globe, Play, Sparkles, Smartphone, ShieldCheck, TrendingUp, Video, Code2, ExternalLink, Mail, Send, CheckCircle2, ArrowUpRight, ArrowLeft, Menu, X, Youtube, Instagram, Facebook, Layers, Cpu, UserCheck, Share2 } from 'lucide-react';
+import { Sun, Moon, Globe, Play, Sparkles, Smartphone, ShieldCheck, TrendingUp, Video, Code2, ExternalLink, Mail, Send, CheckCircle2, ArrowUpRight, ArrowLeft, Menu, X, Youtube, Instagram, Facebook, Layers, Cpu, UserCheck, Share2, ChevronDown } from 'lucide-react';
 
 const WEB3FORMS_ACCESS_KEY = '18ee8bd0-4637-4da0-a787-d633dd11bdd7';
 
@@ -242,64 +242,170 @@ const DATA = {
 
 const PRIVACY_POLICIES = {
   '/privacy-policy/metadata-eraser': {
-    title: 'MetaData Eraser Privacy Policy',
-    subtitle: 'Package name: com.example.metadataeraser',
-    sections: [
-      {
-        title: 'Files and on-device processing',
-        paragraphs: [
-          'MetaData Eraser processes photos, videos, and audio files that you choose, removing supported metadata and C2PA content credentials on your device. Files are not uploaded to our servers for cleaning.',
-          'Cleaning history and app preferences are stored locally on your device and are not sent to developer-operated servers. Any cleaned files you save remain under your device’s file-storage controls.'
-        ]
-      },
-      {
-        title: 'Advertising',
-        paragraphs: [
-          'The free tier uses Google AdMob to display ads. Google may process information such as device identifiers, IP address, approximate location, and ad interactions to deliver, measure, and protect advertising. This processing is governed by Google’s policies and your device and consent settings.'
-        ],
-        links: [{ label: 'Google Privacy Policy', href: 'https://policies.google.com/privacy' }]
-      },
-      {
-        title: 'In-app purchases',
-        paragraphs: [
-          'The app uses Google Play Billing for the MetaData Eraser Pro purchase (product ID: meta_data_eraser_pro). Google Play processes payment information. The app receives purchase status to provide the corresponding Pro entitlement; we do not receive your full payment-card details.'
-        ]
-      },
-      {
-        title: 'Your choices and contact',
-        paragraphs: [
-          'You can manage or remove locally stored app data through your device settings. You can also manage advertising and purchase settings through Google Play and your device settings.',
-          'For privacy questions, contact Moniruzzaman Moni at moniruzzaman.ru@gmail.com or visit zamanmoni.com.'
-        ]
-      }
-    ]
+    en: {
+      title: 'MetaData Eraser Privacy Policy',
+      subtitle: 'Package name: com.example.metadataeraser',
+      sections: [
+        {
+          title: 'Files and on-device processing',
+          paragraphs: [
+            'MetaData Eraser processes photos, videos, and audio files that you choose, removing supported metadata and C2PA content credentials on your device. Files are not uploaded to our servers for cleaning.',
+            'Cleaning history and app preferences are stored locally on your device and are not sent to developer-operated servers. Any cleaned files you save remain under your device’s file-storage controls.'
+          ]
+        },
+        {
+          title: 'Advertising',
+          paragraphs: [
+            'The free tier uses Google AdMob to display ads. Google may process information such as device identifiers, IP address, approximate location, and ad interactions to deliver, measure, and protect advertising. This processing is governed by Google’s policies and your device and consent settings.'
+          ],
+          links: [{ label: 'Google Privacy Policy', href: 'https://policies.google.com/privacy' }]
+        },
+        {
+          title: 'In-app purchases',
+          paragraphs: [
+            'The app uses Google Play Billing for the MetaData Eraser Pro purchase (product ID: meta_data_eraser_pro). Google Play processes payment information. The app receives purchase status to provide the corresponding Pro entitlement; we do not receive your full payment-card details.'
+          ]
+        },
+        {
+          title: 'Your choices and contact',
+          paragraphs: [
+            'You can manage or remove locally stored app data through your device settings. You can also manage advertising and purchase settings through Google Play and your device settings.',
+            'For privacy questions, contact Moniruzzaman Moni at moniruzzaman.ru@gmail.com or visit zamanmoni.com.'
+          ]
+        }
+      ]
+    },
+    bn: {
+      title: 'MetaData Eraser গোপনীয়তা নীতিমালা',
+      subtitle: 'প্যাকেজ নাম: com.example.metadataeraser',
+      sections: [
+        {
+          title: 'ফাইল ও ডিভাইসের অভ্যন্তরে প্রসেসিং',
+          paragraphs: [
+            'MetaData Eraser আপনি যে ছবি, ভিডিও বা অডিও ফাইল নির্বাচন করেন, সেগুলো থেকে সমর্থিত metadata এবং C2PA content credentials আপনার ডিভাইসেই মুছে দেয়। পরিষ্কার করার জন্য ফাইলগুলো আমাদের সার্ভারে আপলোড করা হয় না।',
+            'পরিষ্কার করার ইতিহাস এবং অ্যাপের preference স্থানীয়ভাবে আপনার ডিভাইসে সংরক্ষিত থাকে এবং developer-operated সার্ভারে পাঠানো হয় না। সংরক্ষিত পরিষ্কার করা ফাইলগুলো আপনার ডিভাইসের ফাইল-সংরক্ষণ নিয়ন্ত্রণে থাকে।'
+          ]
+        },
+        {
+          title: 'বিজ্ঞাপন',
+          paragraphs: [
+            'ফ্রি ভার্সনে বিজ্ঞাপন দেখাতে Google AdMob ব্যবহৃত হয়। Google ডিভাইসের শনাক্তকারী, IP address, আনুমানিক location এবং ad interaction-এর মতো তথ্য বিজ্ঞাপন প্রদর্শন, পরিমাপ এবং সুরক্ষার জন্য প্রসেস করতে পারে। এই প্রসেসিং Google-এর নীতিমালা এবং আপনার ডিভাইস ও consent settings দ্বারা নিয়ন্ত্রিত।'
+          ],
+          links: [{ label: 'Google Privacy Policy', href: 'https://policies.google.com/privacy' }]
+        },
+        {
+          title: 'ইন-অ্যাপ ক্রয়',
+          paragraphs: [
+            'MetaData Eraser Pro ক্রয়ের জন্য অ্যাপ Google Play Billing ব্যবহার করে (product ID: meta_data_eraser_pro)। Google Play payment তথ্য প্রসেস করে। সংশ্লিষ্ট Pro entitlement দিতে অ্যাপ purchase status গ্রহণ করে; আমরা আপনার পূর্ণ payment-card তথ্য পাই না।'
+          ]
+        },
+        {
+          title: 'আপনার বিকল্প ও যোগাযোগ',
+          paragraphs: [
+            'ডিভাইস settings থেকে স্থানীয়ভাবে সংরক্ষিত অ্যাপ তথ্য ম্যানেজ বা মুছে দিতে পারেন এবং Google Play বা ডিভাইস settings থেকে বিজ্ঞাপন ও purchase setting নিয়ন্ত্রণ করতে পারেন।',
+            'গোপনীয়তা সংক্রান্ত প্রশ্নে Moniruzzaman Moni-এর সঙ্গে moniruzzaman.ru@gmail.com ঠিকানায় যোগাযোগ করুন অথবা zamanmoni.com দেখুন।'
+          ]
+        }
+      ]
+    }
   },
   '/privacy-policy/deen-e-noor': {
-    title: 'Deen E Noor Privacy Policy',
-    sections: [
-      {
-        title: 'Offline content and on-device use',
-        paragraphs: [
-          'Deen E Noor provides Quran, Hadith, and Namaj Shikkha content for offline use. This content is stored and displayed on your device; using these learning features does not require uploading the content you view or your reading activity to our servers.',
-          'App preferences are saved locally on your device and are not sent to developer-operated servers.'
-        ]
-      },
-      {
-        title: 'Advertising',
-        paragraphs: [
-          'Deen E Noor uses Google AdMob to display ads. Google may process information such as device identifiers, IP address, approximate location, and ad interactions to deliver, measure, and protect advertising. This processing is governed by Google’s policies and your device and consent settings.'
-        ],
-        links: [{ label: 'Google Privacy Policy', href: 'https://policies.google.com/privacy' }]
-      },
-      {
-        title: 'Your choices and contact',
-        paragraphs: [
-          'You can manage or remove locally stored app data through your device settings and manage advertising settings through your device settings.',
-          'For privacy questions, contact the developer through zamanmoni.com.'
-        ],
-        links: [{ label: 'zamanmoni.com', href: 'https://zamanmoni.com' }]
-      }
-    ]
+    en: {
+      title: 'Deen E Noor Privacy Policy',
+      lastUpdated: 'Last updated: December 27, 2026',
+      back: 'Back to Home',
+      sections: [
+        {
+          title: 'Offline use and runtime content loading',
+          paragraphs: [
+            'Prayer Times and Qibla bearing are calculated locally on your device. The app uses coordinates saved in SharedPreferences together with Android GeomagneticField data; these calculations do not require sending coordinates to the developer.',
+            'Quran pronunciation PNG images, audio recitations, Hadith JSON editions, and transliteration fallbacks are not all stored as offline content. The app loads them over the internet at runtime from quran.gov.bd and www.quran.gov.bd, everyayah.com, cdn.islamic.network, api.alquran.cloud, and cdn.jsdelivr.net.',
+            'App preferences are saved locally on your device and are not sent to developer-operated servers.'
+          ]
+        },
+        {
+          title: 'Location and Mosque Finder',
+          paragraphs: [
+            'Coordinates used for Prayer Times and Qibla calculations stay on the device. Opening Mosque Finder or requesting directions sends the relevant coordinates or search query to map and search services.',
+            'Mosque searches and direction links may connect to OpenStreetMap/Overpass mirrors at overpass-api.de, lz4.overpass-api.de, and overpass.private.coffee; Nominatim at nominatim.openstreetmap.org; Photon at photon.komoot.io; and Google Maps links.'
+          ]
+        },
+        {
+          title: 'Firebase Analytics and Crashlytics',
+          paragraphs: [
+            'Deen E Noor uses Google Firebase Analytics and Firebase Crashlytics, whose network endpoints include firebase.googleapis.com and app-measurement.com.',
+            'The app may collect generic feature_open events, consent state, device and operating-system details, and unhandled crash stack traces. No user IDs, email addresses, or GPS coordinates are logged to Firebase.'
+          ]
+        },
+        {
+          title: 'Advertising and Islamic Web Search',
+          paragraphs: [
+            'Deen E Noor uses Google AdMob to display ads. Google may process device identifiers, IP address, approximate location, and ad interactions through googleads.g.doubleclick.net and pagead2.googlesyndication.com to deliver, measure, and protect advertising. This processing is governed by Google’s policies and your device and consent settings.',
+            'Islamic Web Search and WebView traffic are sent to the external search or content service you choose, including html.duckduckgo.com, www.google.com, islamqa.info, hadithbd.com, alkawsar.com, quran.com, sunnah.com, islamhouse.com, and islamweb.net.'
+          ],
+          links: [{ label: 'Google Privacy Policy', href: 'https://policies.google.com/privacy' }]
+        },
+        {
+          title: 'Your choices and contact',
+          paragraphs: [
+            'You can remove locally stored app data through your device settings and manage advertising, analytics, and consent choices through available device and app settings.',
+            'This disclosure is consistent with the app’s Google Play Console Data Safety declarations. For privacy questions or requests, contact Moniruzzaman Moni through https://zamanmoni.com or monicse84@gmail.com.'
+          ],
+          links: [
+            { label: 'zamanmoni.com', href: 'https://zamanmoni.com' },
+            { label: 'monicse84@gmail.com', href: 'mailto:monicse84@gmail.com' }
+          ]
+        }
+      ]
+    },
+    bn: {
+      title: 'Deen E Noor গোপনীয়তা নীতিমালা',
+      lastUpdated: 'সর্বশেষ আপডেট: ২৭ ডিসেম্বর, ২০২৬',
+      back: 'হোমে ফিরুন',
+      sections: [
+        {
+          title: 'অফলাইন ব্যবহার ও রানটাইম কন্টেন্ট লোড',
+          paragraphs: [
+            'নামাজের সময় এবং কিবলার দিকনির্দেশন আপনার ডিভাইসেই স্থানীয়ভাবে হিসাব করা হয়। অ্যাপ SharedPreferences-এ সংরক্ষিত coordinates এবং Android GeomagneticField ডেটা ব্যবহার করে; এই হিসাবের জন্য developer-এর কাছে coordinates পাঠানো হয় না।',
+            'কুরআনের উচ্চারণের PNG ছবি, অডিও তিলাওয়াত, হাদিসের JSON edition এবং transliteration fallback সবসময় অফলাইনে সংরক্ষিত থাকে না। অ্যাপ এগুলো চলাকালীনই ইন্টারনেটের মাধ্যমে quran.gov.bd এবং www.quran.gov.bd, everyayah.com, cdn.islamic.network, api.alquran.cloud এবং cdn.jsdelivr.net থেকে লোড করে।',
+            'অ্যাপের preferences স্থানীয়ভাবে আপনার ডিভাইসে সংরক্ষিত থাকে এবং developer-operated সার্ভারে পাঠানো হয় না।'
+          ]
+        },
+        {
+          title: 'লোকেশন ও মসজিদ সন্ধান',
+          paragraphs: [
+            'নামাজের সময় ও কিবলা হিসাবের জন্য ব্যবহৃত coordinates ডিভাইসে থাকে। মসজিদ সন্ধান বা directions খোললে সংশ্লিষ্ট coordinates বা search query map ও search service-গুলোতে পাঠানো হয়।',
+            'মসজিদ অনুসন্ধান ও direction link OpenStreetMap/Overpass mirror overpass-api.de, lz4.overpass-api.de ও overpass.private.coffee; Nominatim nominatim.openstreetmap.org; Photon photon.komoot.io; এবং Google Maps link-এর সঙ্গে সংযুক্ত হতে পারে।'
+          ]
+        },
+        {
+          title: 'Firebase Analytics ও Crashlytics',
+          paragraphs: [
+            'Deen E Noor Google Firebase Analytics এবং Firebase Crashlytics ব্যবহার করে; এদের network endpoint-এর মধ্যে আছে firebase.googleapis.com এবং app-measurement.com।',
+            'অ্যাপ generic feature_open event, consent state, device ও operating-system-এর তথ্য এবং unhandled crash stack trace সংগ্রহ করতে পারে। Firebase-এ কোনো user ID, email address বা GPS coordinate log করা হয় না।'
+          ]
+        },
+        {
+          title: 'বিজ্ঞাপন ও ইসলামিক ওয়েব সার্চ',
+          paragraphs: [
+            'Deen E Noor বিজ্ঞাপন দেখাতে Google AdMob ব্যবহার করে। Google googleads.g.doubleclick.net এবং pagead2.googlesyndication.com-এর মাধ্যমে বিজ্ঞাপন প্রদর্শন, পরিমাপ ও সুরক্ষার জন্য device identifier, IP address, আনুমানিক location এবং ad interaction প্রসেস করতে পারে। এটি Google-এর নীতিমালা এবং আপনার ডিভাইস ও consent settings দ্বারা নিয়ন্ত্রিত।',
+            'ইসলামিক ওয়েব সার্চ এবং WebView traffic আপনি যে external search বা content service বেছে নেন সেখানে পাঠানো হয়, যেমন html.duckduckgo.com, www.google.com, islamqa.info, hadithbd.com, alkawsar.com, quran.com, sunnah.com, islamhouse.com ও islamweb.net।'
+          ],
+          links: [{ label: 'Google Privacy Policy', href: 'https://policies.google.com/privacy' }]
+        },
+        {
+          title: 'আপনার বিকল্প ও যোগাযোগ',
+          paragraphs: [
+            'ডিভাইস settings থেকে স্থানীয়ভাবে সংরক্ষিত অ্যাপ ডেটা মুছে দিতে পারেন এবং উপলব্ধ ডিভাইস ও অ্যাপ settings থেকে বিজ্ঞাপন, analytics এবং consent-এর বিকল্প নিয়ন্ত্রণ করতে পারেন।',
+            'এই disclosure অ্যাপের Google Play Console Data Safety declarations-এর সঙ্গে সামঞ্জস্যপূর্ণ। গোপনীয়তা সংক্রান্ত প্রশ্ন বা অনুরোধের জন্য Moniruzzaman Moni-এর সঙ্গে https://zamanmoni.com বা monicse84@gmail.com ঠিকানায় যোগাযোগ করুন।'
+          ],
+          links: [
+            { label: 'zamanmoni.com', href: 'https://zamanmoni.com' },
+            { label: 'monicse84@gmail.com', href: 'mailto:monicse84@gmail.com' }
+          ]
+        }
+      ]
+    }
   }
 };
 
@@ -364,7 +470,7 @@ export default function App() {
   const t = DATA[lang];
   const vids = tab === 'all' ? t.videos : t.videos.filter((v) => v.cat === tab);
   const ids = ['#about', '#niches', '#videos', '#tools', '#contact'];
-  const privacyPolicy = PRIVACY_POLICIES[pathname];
+  const privacyPolicy = PRIVACY_POLICIES[pathname]?.[lang];
 
   const iconNiche = (id) => {
     if (id === 'tech') return <Smartphone className="w-6 h-6 text-sky-400" />;
@@ -386,14 +492,24 @@ export default function App() {
         <header className={`border-b ${dark ? 'bg-slate-950/85 border-slate-800' : 'bg-white/85 border-slate-200'}`}>
           <div className="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
             <a href="/" onClick={(e) => navigateTo(e, '/')} className="font-bold hover:text-sky-500 transition-colors">Moniruzzaman Moni</a>
-            <button
-              type="button"
-              onClick={() => setDark(!dark)}
-              aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
-              className={`p-2 rounded-full border cursor-pointer ${dark ? 'bg-slate-900 border-slate-700 text-amber-400' : 'bg-slate-100 border-slate-300 text-slate-700'}`}
-            >
-              {dark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
-            </button>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setLang(lang === 'en' ? 'bn' : 'en')}
+                aria-label={lang === 'en' ? 'Switch to Bangla' : 'Switch to English'}
+                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border cursor-pointer ${dark ? 'bg-slate-900 border-slate-700 text-slate-200' : 'bg-slate-100 border-slate-300 text-slate-800'}`}
+              >
+                <Globe className="w-3.5 h-3.5 text-sky-500" /><span>{lang === 'en' ? 'বাংলা' : 'EN'}</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setDark(!dark)}
+                aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
+                className={`p-2 rounded-full border cursor-pointer ${dark ? 'bg-slate-900 border-slate-700 text-amber-400' : 'bg-slate-100 border-slate-300 text-slate-700'}`}
+              >
+                {dark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+              </button>
+            </div>
           </div>
         </header>
         <main className="max-w-4xl mx-auto px-4 py-10 sm:py-14">
@@ -402,16 +518,24 @@ export default function App() {
             onClick={(e) => navigateTo(e, '/')}
             className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border text-sm font-semibold transition-colors ${dark ? 'bg-slate-900 border-slate-700 hover:bg-slate-800' : 'bg-white border-slate-300 hover:bg-slate-100'}`}
           >
-            <ArrowLeft className="w-4 h-4" /> Back to Home
+            <ArrowLeft className="w-4 h-4" /> {privacyPolicy.back || (lang === 'bn' ? 'হোমে ফিরুন' : 'Back to Home')}
           </a>
           <article className={`mt-8 p-6 sm:p-10 rounded-3xl border ${dark ? 'bg-slate-900/70 border-slate-800' : 'bg-white border-slate-200 shadow-sm'}`}>
             <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight">{privacyPolicy.title}</h1>
             {privacyPolicy.subtitle && <p className={`mt-3 text-sm ${dark ? 'text-slate-400' : 'text-slate-600'}`}>{privacyPolicy.subtitle}</p>}
-            <div className="mt-8 space-y-8">
-              {privacyPolicy.sections.map((section) => (
-                <section key={section.title}>
-                  <h2 className="text-xl font-bold mb-3">{section.title}</h2>
-                  <div className={`space-y-3 leading-relaxed ${dark ? 'text-slate-300' : 'text-slate-700'}`}>
+            {privacyPolicy.lastUpdated && <p className={`mt-3 text-sm font-medium ${dark ? 'text-slate-400' : 'text-slate-600'}`}>{privacyPolicy.lastUpdated}</p>}
+            <div className="mt-8 space-y-4">
+              {privacyPolicy.sections.map((section, index) => (
+                <details
+                  key={section.title}
+                  open={index === 0}
+                  className={`group rounded-2xl border ${dark ? 'bg-slate-950/40 border-slate-800' : 'bg-slate-50 border-slate-200'}`}
+                >
+                  <summary className="list-none cursor-pointer px-5 py-4 sm:px-6 flex items-center justify-between gap-4 font-bold text-base sm:text-lg">
+                    <span>{section.title}</span>
+                    <ChevronDown className={`w-5 h-5 shrink-0 text-sky-500 transition-transform duration-200 group-open:rotate-180`} />
+                  </summary>
+                  <div className={`px-5 pb-5 sm:px-6 sm:pb-6 space-y-3 leading-relaxed ${dark ? 'text-slate-300' : 'text-slate-700'}`}>
                     {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
                     {section.links && (
                       <p className="flex flex-wrap gap-x-4 gap-y-2">
@@ -421,7 +545,7 @@ export default function App() {
                       </p>
                     )}
                   </div>
-                </section>
+                </details>
               ))}
             </div>
           </article>
