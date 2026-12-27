@@ -18,7 +18,7 @@ const DATA = {
     nav: ['About', 'Expertise', 'Content', 'Tools', 'Connect'],
     badge: 'Digital Creator • Tech & AI Educator • App Developer',
     greeting: "Hi, I'm",
-    name: 'Moniruzzaman Moni',
+    name: 'Md Maniruzzaman',
     tagline: 'Educating Through Tech & AI, and Crafting Useful Mobile & Web Apps.',
     desc: 'Helping thousands navigate smartphone optimization, emerging AI workflows, social media growth, and privacy-first mobile & web apps.',
     cta1: 'Explore Latest Videos',
@@ -116,7 +116,7 @@ const DATA = {
     socTag: 'JOIN THE COMMUNITY',
     socTitle: 'Follow Across Social Platforms',
     socials: [
-      ['Facebook', 'Moniruzzaman Moni', 'Daily tech reels, social media tips, and community posts.', 'https://www.facebook.com/share/1CZ5ZPiLYm/', 'Follow on Facebook', 'Primary Hub'],
+      ['Facebook', 'Md Maniruzzaman', 'Daily tech reels, social media tips, and community posts.', 'https://www.facebook.com/share/1CZ5ZPiLYm/', 'Follow on Facebook', 'Primary Hub'],
       ['Instagram', '@mzaman.moni', 'Behind-the-scenes stories, lifestyle snapshots, and quick reels.', 'https://www.instagram.com/mzaman.moni', 'Follow on Instagram', 'Lifestyle & Reels'],
       ['YouTube', '@moniruzzaman.ru', 'In-depth tutorials, AI guides, and full-length vlogs.', 'https://www.youtube.com/@moniruzzaman.ru', 'Subscribe on YouTube', 'Long-Form Videos']
     ],
@@ -124,13 +124,13 @@ const DATA = {
     conTitle: "Let's Create Something Impactful Together",
     conSub: 'Open for brand sponsorships, tech/AI app reviews, digital campaigns, and collaborations.',
     form: { name: 'Your Name', email: 'Email Address', topic: 'Inquiry Type', topics: ['Brand Sponsorship / Review', 'Content Collaboration', 'Tech / Social Consultation', 'General Message'], msg: 'Message', btn: 'Send Message', sending: 'Sending...', sent: 'Message Received!', sentSub: 'Thank you for reaching out. I will get back to you soon.', reset: 'Send Another' },
-    rights: '© 2026 Moniruzzaman Moni (zamanmoni.com). All rights reserved.'
+    rights: '© 2026 Md Maniruzzaman (zamanmoni.com). All rights reserved.'
   },
   bn: {
     nav: ['পরিচিতি', 'বিষয়বস্তু', 'ভিডিও', 'এআই ও টুলস', 'যোগাযোগ'],
     badge: 'ডিজিটাল ক্রিয়েটর • টেক ও এআই এডুকেটর • অ্যাপ ডেভেলপার',
     greeting: 'স্বাগতম, আমি',
-    name: 'মনিরুজ্জামান মনি',
+    name: 'Md Maniruzzaman',
     tagline: 'টেক ও এআই শিক্ষার পাশাপাশি কার্যকর মোবাইল ও ওয়েব অ্যাপ তৈরি।',
     desc: 'স্মার্টফোন অপ্টিমাইজেশন, আধুনিক AI টুলস, সোশ্যাল মিডিয়া গ্রোথ এবং প্রাইভেসি-ফার্স্ট মোবাইল ও ওয়েব অ্যাপ নিয়ে সহজ ও কার্যকর কাজ করছি।',
     cta1: 'সাম্প্রতিক ভিডিও দেখুন',
@@ -228,7 +228,7 @@ const DATA = {
     socTag: 'কমিউনিটিতে যুক্ত হোন',
     socTitle: 'সোশ্যাল মিডিয়ায় আমাকে ফলো করুন',
     socials: [
-      ['Facebook', 'Moniruzzaman Moni', 'প্রতিদিনের টেক রিলস, সোশ্যাল মিডিয়া টিপস এবং কমিউনিটি পোস্ট।', 'https://www.facebook.com/share/1CZ5ZPiLYm/', 'ফেসবুকে ফলো করুন', 'মূল প্ল্যাটফর্ম'],
+      ['Facebook', 'Md Maniruzzaman', 'প্রতিদিনের টেক রিলস, সোশ্যাল মিডিয়া টিপস এবং কমিউনিটি পোস্ট।', 'https://www.facebook.com/share/1CZ5ZPiLYm/', 'ফেসবুকে ফলো করুন', 'মূল প্ল্যাটফর্ম'],
       ['Instagram', '@mzaman.moni', 'বিহাইন্ড দ্য সিনস স্টোরি, লাইফস্টাইল মুহূর্ত এবং কুইক রিলস।', 'https://www.instagram.com/mzaman.moni', 'ইনস্টাগ্রামে ফলো করুন', 'লাইফস্টাইল ও রিলস'],
       ['YouTube', '@moniruzzaman.ru', 'বিস্তারিত টিউটোরিয়াল, এআই গাইড এবং ফুল-লেন্থ ভ্লগ ভিডিও।', 'https://www.youtube.com/@moniruzzaman.ru', 'ইউটিউবে সাবস্ক্রাইব করুন', 'বিস্তারিত ভিডিও']
     ],
@@ -236,7 +236,7 @@ const DATA = {
     conTitle: 'একসাথে নতুন কিছু তৈরি করা যাক',
     conSub: 'ব্র্যান্ড স্পন্সরশিপ, টেক বা AI অ্যাপ রিভিউ এবং কোলাবরেশনের জন্য মেসেজ পাঠান।',
     form: { name: 'আপনার নাম', email: 'ইমেইল অ্যাড্রেস', topic: 'বিষয় নির্বাচন করুন', topics: ['ব্র্যান্ড স্পন্সরশিপ / রিভিউ', 'কন্টেন্ট কোলাবরেশন', 'টেক / সোশ্যাল পরামর্শ', 'সাধারণ বার্তা'], msg: 'আপনার বার্তা', btn: 'বার্তা পাঠান', sending: 'পাঠানো হচ্ছে...', sent: 'বার্তা পাঠানো হয়েছে!', sentSub: 'যোগাযোগ করার জন্য ধন্যবাদ। শীঘ্রই উত্তর দেব।', reset: 'আরেকটি বার্তা পাঠান' },
-    rights: '© ২০২৬ মনিরুজ্জামান মনি (zamanmoni.com)। সর্বস্বত্ব সংরক্ষিত।'
+    rights: '© ২০২৬ Md Maniruzzaman (zamanmoni.com)। সর্বস্বত্ব সংরক্ষিত।'
   }
 };
 
@@ -270,7 +270,7 @@ const PRIVACY_POLICIES = {
           title: 'Your choices and contact',
           paragraphs: [
             'You can manage or remove locally stored app data through your device settings. You can also manage advertising and purchase settings through Google Play and your device settings.',
-            'For privacy questions, contact Moniruzzaman Moni at moniruzzaman.ru@gmail.com or visit zamanmoni.com.'
+            'For privacy questions, contact Md Maniruzzaman at moniruzzaman.ru@gmail.com or visit zamanmoni.com.'
           ]
         }
       ]
@@ -303,7 +303,7 @@ const PRIVACY_POLICIES = {
           title: 'আপনার বিকল্প ও যোগাযোগ',
           paragraphs: [
             'ডিভাইস settings থেকে স্থানীয়ভাবে সংরক্ষিত অ্যাপ তথ্য ম্যানেজ বা মুছে দিতে পারেন এবং Google Play বা ডিভাইস settings থেকে বিজ্ঞাপন ও purchase setting নিয়ন্ত্রণ করতে পারেন।',
-            'গোপনীয়তা সংক্রান্ত প্রশ্নে Moniruzzaman Moni-এর সঙ্গে moniruzzaman.ru@gmail.com ঠিকানায় যোগাযোগ করুন অথবা zamanmoni.com দেখুন।'
+            'গোপনীয়তা সংক্রান্ত প্রশ্নে Md Maniruzzaman-এর সঙ্গে moniruzzaman.ru@gmail.com ঠিকানায় যোগাযোগ করুন অথবা zamanmoni.com দেখুন।'
           ]
         }
       ]
@@ -349,7 +349,7 @@ const PRIVACY_POLICIES = {
           title: 'Your choices and contact',
           paragraphs: [
             'You can remove locally stored app data through your device settings and manage advertising, analytics, and consent choices through available device and app settings.',
-            'This disclosure is consistent with the app’s Google Play Console Data Safety declarations. For privacy questions or requests, contact Moniruzzaman Moni through https://zamanmoni.com or monicse84@gmail.com.'
+            'This disclosure is consistent with the app’s Google Play Console Data Safety declarations. For privacy questions or requests, contact Md Maniruzzaman through https://zamanmoni.com or monicse84@gmail.com.'
           ],
           links: [
             { label: 'zamanmoni.com', href: 'https://zamanmoni.com' },
@@ -397,7 +397,7 @@ const PRIVACY_POLICIES = {
           title: 'আপনার বিকল্প ও যোগাযোগ',
           paragraphs: [
             'ডিভাইস settings থেকে স্থানীয়ভাবে সংরক্ষিত অ্যাপ ডেটা মুছে দিতে পারেন এবং উপলব্ধ ডিভাইস ও অ্যাপ settings থেকে বিজ্ঞাপন, analytics এবং consent-এর বিকল্প নিয়ন্ত্রণ করতে পারেন।',
-            'এই disclosure অ্যাপের Google Play Console Data Safety declarations-এর সঙ্গে সামঞ্জস্যপূর্ণ। গোপনীয়তা সংক্রান্ত প্রশ্ন বা অনুরোধের জন্য Moniruzzaman Moni-এর সঙ্গে https://zamanmoni.com বা monicse84@gmail.com ঠিকানায় যোগাযোগ করুন।'
+            'এই disclosure অ্যাপের Google Play Console Data Safety declarations-এর সঙ্গে সামঞ্জস্যপূর্ণ। গোপনীয়তা সংক্রান্ত প্রশ্ন বা অনুরোধের জন্য Md Maniruzzaman-এর সঙ্গে https://zamanmoni.com বা monicse84@gmail.com ঠিকানায় যোগাযোগ করুন।'
           ],
           links: [
             { label: 'zamanmoni.com', href: 'https://zamanmoni.com' },
@@ -491,7 +491,7 @@ export default function App() {
       <div className={`min-h-screen transition-colors duration-300 ${dark ? 'bg-slate-950 text-slate-100' : 'bg-slate-50 text-slate-900'}`}>
         <header className={`border-b ${dark ? 'bg-slate-950/85 border-slate-800' : 'bg-white/85 border-slate-200'}`}>
           <div className="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
-            <a href="/" onClick={(e) => navigateTo(e, '/')} className="font-bold hover:text-sky-500 transition-colors">Moniruzzaman Moni</a>
+            <a href="/" onClick={(e) => navigateTo(e, '/')} className="font-bold hover:text-sky-500 transition-colors">Md Maniruzzaman</a>
             <div className="flex items-center gap-2">
               <button
                 type="button"
@@ -559,7 +559,7 @@ export default function App() {
       <header className={`sticky top-0 z-50 backdrop-blur-xl border-b ${dark ? 'bg-slate-950/85 border-slate-800' : 'bg-white/85 border-slate-200'}`}>
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
           <a href="#" className="w-10 h-10 rounded-xl overflow-hidden bg-gradient-to-tr from-sky-500 to-violet-600 p-0.5 shadow-lg">
-            {!imgErr ? <img src="/Moniruzzaman.png" alt="Moniruzzaman Moni" onError={() => setImgErr(true)} className="w-full h-full object-cover object-top rounded-[10px]" /> : <div className="w-full h-full flex items-center justify-center text-white font-bold">ZM</div>}
+            {!imgErr ? <img src="/Moniruzzaman.png" alt="Md Maniruzzaman" onError={() => setImgErr(true)} className="w-full h-full object-cover object-top rounded-[10px]" /> : <div className="w-full h-full flex items-center justify-center text-white font-bold">ZM</div>}
           </a>
           <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
             {t.nav.map((n, i) => <a key={i} href={ids[i]} className="hover:text-sky-500 transition-colors">{n}</a>)}
@@ -618,11 +618,11 @@ export default function App() {
             <div className={`rounded-3xl p-6 border shadow-2xl ${dark ? 'bg-slate-900/80 border-slate-800' : 'bg-white border-slate-200'}`}>
               <div className="flex items-center gap-4 pb-5 border-b border-slate-800/40">
                 <div className="w-20 h-20 rounded-2xl overflow-hidden bg-gradient-to-br from-sky-500 to-violet-600 p-0.5 shrink-0">
-                  {!imgErr ? <img src="/Moniruzzaman.png" alt="Moniruzzaman Moni" onError={() => setImgErr(true)} className="w-full h-full object-cover object-top rounded-[14px]" /> : <div className="w-full h-full flex items-center justify-center text-white font-bold text-2xl">MM</div>}
+                  {!imgErr ? <img src="/Moniruzzaman.png" alt="Md Maniruzzaman" onError={() => setImgErr(true)} className="w-full h-full object-cover object-top rounded-[14px]" /> : <div className="w-full h-full flex items-center justify-center text-white font-bold text-2xl">MM</div>}
                 </div>
                 <div>
                   <div className="flex items-center gap-1.5">
-                    <h2 className="font-bold text-lg">Moniruzzaman Moni</h2>
+                    <h2 className="font-bold text-lg">Md Maniruzzaman</h2>
                     <UserCheck className="w-4 h-4 text-sky-500" />
                   </div>
                   <p className="text-xs text-sky-500 font-medium">@moniruzzaman.ru</p>
