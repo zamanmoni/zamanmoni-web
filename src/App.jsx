@@ -318,29 +318,29 @@ const PRIVACY_POLICIES = {
         {
           title: 'Offline use and runtime content loading',
           paragraphs: [
-            'Prayer Times and Qibla bearing are calculated locally on your device. The app uses coordinates saved in SharedPreferences together with Android GeomagneticField data; these calculations do not require sending coordinates to the developer.',
+            'Prayer Times and Qibla bearing are calculated locally on your device using coordinates saved in Android SharedPreferences and Android GeomagneticField data. These calculations do not require sending coordinates to the developer. However, coordinates are not strictly kept on-device: Mosque Finder requests and Google Maps directions may transmit them to the services described below.',
             'Quran pronunciation PNG images, audio recitations, Hadith JSON editions, and transliteration fallbacks are not all stored as offline content. The app loads them over the internet at runtime from quran.gov.bd and www.quran.gov.bd, everyayah.com, cdn.islamic.network, api.alquran.cloud, and cdn.jsdelivr.net.',
-            'App preferences are saved locally on your device and are not sent to developer-operated servers.'
+            'App preferences are saved locally on your device and are not sent to developer-operated servers. Android backup or device transfer may include SharedPreferences data unless it is excluded by the app’s backup_rules.xml and data_extraction_rules.xml.'
           ]
         },
         {
           title: 'Location and Mosque Finder',
           paragraphs: [
-            'Coordinates used for Prayer Times and Qibla calculations stay on the device. Opening Mosque Finder or requesting directions sends the relevant coordinates or search query to map and search services.',
-            'Mosque searches and direction links may connect to OpenStreetMap/Overpass mirrors at overpass-api.de, lz4.overpass-api.de, and overpass.private.coffee; Nominatim at nominatim.openstreetmap.org; Photon at photon.komoot.io; and Google Maps links.'
+            'Coordinates are stored locally in Android SharedPreferences for Prayer Times and Qibla calculations. When you open Mosque Finder, the app sends a coordinate-based search to OpenStreetMap/Overpass mirrors at overpass-api.de, lz4.overpass-api.de, and overpass.private.coffee, with Nominatim at nominatim.openstreetmap.org and Photon at photon.komoot.io as fallback services. Google Maps directions may also receive your origin and destination coordinates.',
+            'The app uses Android Geocoder to look up a district from location coordinates. Whether that lookup uses a network service, and how the request is handled, depends on the device, Android version, and Geocoder provider.'
           ]
         },
         {
           title: 'Firebase Analytics and Crashlytics',
           paragraphs: [
             'Deen E Noor uses Google Firebase Analytics and Firebase Crashlytics, whose network endpoints include firebase.googleapis.com and app-measurement.com.',
-            'The app may collect generic feature_open events, consent state, device and operating-system details, and unhandled crash stack traces. No user IDs, email addresses, or GPS coordinates are logged to Firebase.'
+            'The app may collect generic feature_open events, consent state, device and operating-system details, and unhandled crash stack traces. The app does not require an account and does not set a developer-assigned user ID or log email addresses or GPS coordinates to Firebase. Firebase SDKs may process Firebase installation or app-instance IDs. Firebase Analytics collection is gated by the UMP consent result; Firebase Crashlytics collection is not gated by the UMP consent flow.'
           ]
         },
         {
           title: 'Advertising and Islamic Web Search',
           paragraphs: [
-            'Deen E Noor uses Google AdMob to display ads. Google may process device identifiers, IP address, approximate location, and ad interactions through googleads.g.doubleclick.net and pagead2.googlesyndication.com to deliver, measure, and protect advertising. This processing is governed by Google’s policies and your device and consent settings.',
+            'Deen E Noor uses Google AdMob to display ads. Google may process advertising IDs and other device identifiers, IP address, approximate location, and ad interactions through googleads.g.doubleclick.net and pagead2.googlesyndication.com to deliver, measure, and protect advertising. AdMob requests are subject to the app’s UMP consent checks and Google’s policies; Google SDK identifiers may still be processed as described by Google.',
             'Islamic Web Search and WebView traffic are sent to the external search or content service you choose, including html.duckduckgo.com, www.google.com, islamqa.info, hadithbd.com, alkawsar.com, quran.com, sunnah.com, islamhouse.com, and islamweb.net.'
           ],
           links: [{ label: 'Google Privacy Policy', href: 'https://policies.google.com/privacy' }]
@@ -366,29 +366,29 @@ const PRIVACY_POLICIES = {
         {
           title: 'অফলাইন ব্যবহার ও রানটাইম কন্টেন্ট লোড',
           paragraphs: [
-            'নামাজের সময় এবং কিবলার দিকনির্দেশন আপনার ডিভাইসেই স্থানীয়ভাবে হিসাব করা হয়। অ্যাপ SharedPreferences-এ সংরক্ষিত coordinates এবং Android GeomagneticField ডেটা ব্যবহার করে; এই হিসাবের জন্য developer-এর কাছে coordinates পাঠানো হয় না।',
+            'নামাজের সময় এবং কিবলার দিকনির্দেশনা আপনার ডিভাইসেই স্থানীয়ভাবে হিসাব করা হয়। অ্যাপ Android SharedPreferences-এ সংরক্ষিত coordinates এবং Android GeomagneticField ডেটা ব্যবহার করে। এই হিসাবের জন্য developer-এর কাছে coordinates পাঠানোর প্রয়োজন হয় না। তবে coordinates শুধু ডিভাইসেই সীমাবদ্ধ থাকে না: নিচে বর্ণিত Mosque Finder অনুরোধ ও Google Maps directions-এ এগুলো সংশ্লিষ্ট service-এ পাঠানো হতে পারে।',
             'কুরআনের উচ্চারণের PNG ছবি, অডিও তিলাওয়াত, হাদিসের JSON edition এবং transliteration fallback সবসময় অফলাইনে সংরক্ষিত থাকে না। অ্যাপ এগুলো চলাকালীনই ইন্টারনেটের মাধ্যমে quran.gov.bd এবং www.quran.gov.bd, everyayah.com, cdn.islamic.network, api.alquran.cloud এবং cdn.jsdelivr.net থেকে লোড করে।',
-            'অ্যাপের preferences স্থানীয়ভাবে আপনার ডিভাইসে সংরক্ষিত থাকে এবং developer-operated সার্ভারে পাঠানো হয় না।'
+            'অ্যাপের preferences স্থানীয়ভাবে আপনার ডিভাইসে সংরক্ষিত থাকে এবং developer-operated সার্ভারে পাঠানো হয় না। Android backup বা device transfer-এ SharedPreferences অন্তর্ভুক্ত হতে পারে, যদি app-এর backup_rules.xml এবং data_extraction_rules.xml-এ সেগুলো বাদ না দেওয়া থাকে।'
           ]
         },
         {
           title: 'লোকেশন ও মসজিদ সন্ধান',
           paragraphs: [
-            'নামাজের সময় ও কিবলা হিসাবের জন্য ব্যবহৃত coordinates ডিভাইসে থাকে। মসজিদ সন্ধান বা directions খোললে সংশ্লিষ্ট coordinates বা search query map ও search service-গুলোতে পাঠানো হয়।',
-            'মসজিদ অনুসন্ধান ও direction link OpenStreetMap/Overpass mirror overpass-api.de, lz4.overpass-api.de ও overpass.private.coffee; Nominatim nominatim.openstreetmap.org; Photon photon.komoot.io; এবং Google Maps link-এর সঙ্গে সংযুক্ত হতে পারে।'
+            'নামাজের সময় ও কিবলা হিসাবের জন্য coordinates Android SharedPreferences-এ স্থানীয়ভাবে সংরক্ষিত থাকে। Mosque Finder খুললে OpenStreetMap/Overpass mirror overpass-api.de, lz4.overpass-api.de ও overpass.private.coffee-তে coordinates-ভিত্তিক অনুসন্ধান পাঠানো হয়; বিকল্প service হিসেবে Nominatim nominatim.openstreetmap.org এবং Photon photon.komoot.io ব্যবহৃত হতে পারে। Google Maps directions-এ আপনার যাত্রার শুরু ও গন্তব্যের coordinates পাঠানো হতে পারে।',
+            'অবস্থান থেকে জেলা নির্ধারণ করতে অ্যাপ Android Geocoder ব্যবহার করে। এই lookup নেটওয়ার্ক service ব্যবহার করে কি না এবং অনুরোধটি কীভাবে প্রক্রিয়া হয় তা device, Android version ও Geocoder provider-এর ওপর নির্ভর করে।'
           ]
         },
         {
           title: 'Firebase Analytics ও Crashlytics',
           paragraphs: [
             'Deen E Noor Google Firebase Analytics এবং Firebase Crashlytics ব্যবহার করে; এদের network endpoint-এর মধ্যে আছে firebase.googleapis.com এবং app-measurement.com।',
-            'অ্যাপ generic feature_open event, consent state, device ও operating-system-এর তথ্য এবং unhandled crash stack trace সংগ্রহ করতে পারে। Firebase-এ কোনো user ID, email address বা GPS coordinate log করা হয় না।'
+            'অ্যাপ generic feature_open event, consent state, device ও operating-system-এর তথ্য এবং unhandled crash stack trace সংগ্রহ করতে পারে। অ্যাপ ব্যবহারে account প্রয়োজন হয় না এবং developer-assigned user ID সেট করা হয় না; Firebase-এ email address বা GPS coordinate log করা হয় না। Firebase SDK installation বা app-instance ID প্রক্রিয়া করতে পারে। Firebase Analytics সংগ্রহ UMP consent result অনুযায়ী নিয়ন্ত্রিত হয়; Firebase Crashlytics সংগ্রহ UMP consent flow দ্বারা নিয়ন্ত্রিত নয়।'
           ]
         },
         {
           title: 'বিজ্ঞাপন ও ইসলামিক ওয়েব সার্চ',
           paragraphs: [
-            'Deen E Noor বিজ্ঞাপন দেখাতে Google AdMob ব্যবহার করে। Google googleads.g.doubleclick.net এবং pagead2.googlesyndication.com-এর মাধ্যমে বিজ্ঞাপন প্রদর্শন, পরিমাপ ও সুরক্ষার জন্য device identifier, IP address, আনুমানিক location এবং ad interaction প্রসেস করতে পারে। এটি Google-এর নীতিমালা এবং আপনার ডিভাইস ও consent settings দ্বারা নিয়ন্ত্রিত।',
+            'Deen E Noor বিজ্ঞাপন দেখাতে Google AdMob ব্যবহার করে। Google বিজ্ঞাপন প্রদর্শন, পরিমাপ ও সুরক্ষার জন্য advertising ID ও অন্যান্য device identifier, IP address, আনুমানিক location এবং ad interaction googleads.g.doubleclick.net ও pagead2.googlesyndication.com-এর মাধ্যমে প্রক্রিয়া করতে পারে। AdMob request অ্যাপের UMP consent check এবং Google-এর নীতিমালার অধীন; Google SDK identifier-ও Google-এর বর্ণনা অনুযায়ী প্রক্রিয়া হতে পারে।',
             'ইসলামিক ওয়েব সার্চ এবং WebView traffic আপনি যে external search বা content service বেছে নেন সেখানে পাঠানো হয়, যেমন html.duckduckgo.com, www.google.com, islamqa.info, hadithbd.com, alkawsar.com, quran.com, sunnah.com, islamhouse.com ও islamweb.net।'
           ],
           links: [{ label: 'Google Privacy Policy', href: 'https://policies.google.com/privacy' }]
